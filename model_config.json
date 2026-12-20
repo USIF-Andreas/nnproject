@@ -1,0 +1,19 @@
+{
+  "model": "efficientnet_b0",
+  "image_size": [128, 128],
+  "mean": [0.485, 0.456, 0.406],
+  "std": [0.229, 0.224, 0.225],
+  "classes": [
+    "baseball_field",
+    "beach",
+    "dense_residential",
+    "farmland",
+    "forest",
+    "harbor",
+    "medium_residential",
+    "parking_lot",
+    "river",
+    "sparse_residential",
+    "storage_tanks"
+  ]
+}
